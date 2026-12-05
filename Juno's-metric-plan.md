@@ -20,4 +20,6 @@ Juno's Decision Bottleneck Finder should reduce the time Product Managers spend 
 
 **Review:** End of a proposed six-week pilot, measured from its agreed start date, with interim quality and safety checks.
 
-**Stop condition**: Suspend the affected capability immediately for fabricated material evidence, restricted-data disclosure, unauthorised actions or concealed incomplete retrievals. Reconsider investment if meaningful time savings are not demonstrated after corrective testing.
+**Stop condition**: Suspend the affected capability immediately for fabricated material evidence, restricted-data disclosure, unauthorised actions or concealed incomplete retrievals. 
+
+Reconsider investment if meaningful time savings are not demonstrated after corrective testing.
