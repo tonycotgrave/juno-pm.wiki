@@ -8,7 +8,7 @@ Juno's Decision Bottleneck Finder should reduce the time Product Managers spend 
 
 **Baseline**: To be measured through manual Jira triage tasks; no baseline has yet been established.
 
-**Target**: A proposed 20% reduction in median triage time, without compromising quality or safety.
+**Target**: A proposed 20% reduction in median triage time, without compromising quality or safety, (assumption that this would be an acceptable saving).
 
 **Usage metric and warning pattern**
 
