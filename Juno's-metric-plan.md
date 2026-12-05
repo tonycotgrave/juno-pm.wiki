@@ -4,11 +4,11 @@ Juno's Decision Bottleneck Finder should reduce the time Product Managers spend 
 
 **Goal metric, baseline and target**
 
-**Metric**: Average time to actionable triage, including verification and corrections.
+**Metric**: Median time to actionable triage, including verification and corrections.
 
 **Baseline**: To be measured through manual Jira triage tasks; no baseline has yet been established.
 
-**Target**: A proposed 20% reduction in average triage time, without compromising quality or safety, (assumption that this would be an acceptable saving).
+**Target**: A proposed 20% reduction in median triage time, without compromising quality or safety, (assumption that this would be an acceptable saving).
 
 **Usage metric and warning pattern**
 
